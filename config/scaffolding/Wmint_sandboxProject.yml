@@ -45,6 +45,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+- serviceName: pub.flow:setHTTPResponse
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1351
 - serviceName: project.wmint_sandbox.integrations:receiveMessage
   packages:
   - name: Wmint_sandboxProject
@@ -53,10 +57,6 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
-- serviceName: pub.flow:setHTTPResponse
-  packages:
-  - name: WmPublic
-    version: 12.1.0.0.1351
 - serviceName: pub.utils:generateUUID
   packages:
   - name: WmPublic
