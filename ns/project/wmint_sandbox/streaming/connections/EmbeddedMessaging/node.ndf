@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">streamingAccount</value>
+  <value name="node_nsName">project.wmint_sandbox.streaming.connections:EmbeddedMessaging</value>
+  <value name="node_pkg">Wmint_sandboxProject</value>
+  <value name="is_public">false</value>
+  <value name="assetId">Wmint_sandboxProject.project.wmint_sandbox.streaming.connections:EmbeddedMessaging</value>
+  <value name="connectionName">EmbeddedMessaging</value>
+  <value name="description">This is the default embedded messaging account</value>
+  <value name="providerURI">nhps://wmint-stage00-um-svc-http.cp4i.svc.cluster.local:443/</value>
+  <value name="clientId">EMfb274d86023646ecb5b38d279ffd2c07</value>
+  <value name="securityProtocol"></value>
+  <value name="keystoreAlias"></value>
+  <value name="keystoreKeyAlias"></value>
+  <value name="truststoreAlias"></value>
+  <value name="additionalProperties">streaming.connection.factory=embeddedMessaging</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">integration-admin</value>
+    <value name="modifiedBy">integration-admin</value>
+    <value name="createdDate">2026-12-17T08:19:09.433595488Z</value>
+    <value name="lastModifiedDate">2026-12-17T08:19:09.433595488Z</value>
+  </record>
+</Values>

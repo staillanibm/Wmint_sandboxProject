@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.data.ISMemDataImpl">
+    <array name="StreamingConfiguration" type="record" depth="1">
+      <record javaclass="com.wm.data.ISMemDataImpl">
+        <value name="name">Wmint_sandboxProject_project.wmint_sandbox.streaming.connections:EmbeddedMessaging</value>
+        <value name="description">This is the default embedded messaging account</value>
+        <value name="package">Wmint_sandboxProject</value>
+        <value name="type">Universal Messaging</value>
+        <value name="clientId">EMfb274d86023646ecb5b38d279ffd2c07</value>
+        <value name="enabled">false</value>
+        <value name="other_properties">streaming.connection.factory=embeddedMessaging</value>
+        <value name="dynamic_properties">jms.username=admin
+jms.password=*****
+um.server.url=nhps://wmint-stage00-um-svc-http.cp4i.svc.cluster.local:443/</value>
+        <value name="securityProtocol"></value>
+        <value name="truststoreAlias"></value>
+        <value name="keystoreAlias"></value>
+        <value name="keystoreKeyAlias"></value>
+      </record>
+    </array>
+  </record>
+</IDataXMLCoder>
