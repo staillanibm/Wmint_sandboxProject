@@ -82,18 +82,11 @@
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
     <value name="lastModifiedBy">integration-admin</value>
-    <value name="lastModifiedDate">2026-12-17T15:01:48.242109768Z</value>
+    <value name="lastModifiedDate">2026-12-17T15:26:36.286748719Z</value>
     <value name="displayName">receiveMessage</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">
       <record name="/0" javaclass="com.wm.util.Values">
-        <value name="name">BLOCK</value>
-        <value name="itemType">CONTROLS</value>
-        <value name="nodePathNew">0</value>
-        <number name="nodeIndex" type="Long">0</number>
-        <number name="lineNumberForDebug" type="Long">1</number>
-      </record>
-      <record name="/0/0" javaclass="com.wm.util.Values">
         <value name="name">IF</value>
         <value name="itemType">CONTROLS</value>
         <record name="config" javaclass="com.wm.util.Values">
@@ -110,7 +103,7 @@
         <number name="nodeIndex" type="Long">0</number>
         <number name="lineNumberForDebug" type="Long">2</number>
       </record>
-      <record name="/0/0/0" javaclass="com.wm.util.Values">
+      <record name="/0/0" javaclass="com.wm.util.Values">
         <null name="name"/>
         <value name="itemType">SERVICES</value>
         <record name="serviceInfo" javaclass="com.wm.util.Values">

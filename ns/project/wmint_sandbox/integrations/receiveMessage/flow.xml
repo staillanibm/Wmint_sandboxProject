@@ -5,11 +5,6 @@
 
   <!-- nodes -->
 
-<SEQUENCE NAME="SEQUENCE" TIMEOUT="" EXIT-ON="FAILURE">
-  <COMMENT></COMMENT>
-
-  <!-- nodes -->
-
 <SEQUENCE NAME="IF" EXIT-ON="FAILURE" CONDITION="((%/message%==$null))" FORM="IF">
 
   <!-- nodes -->
@@ -265,7 +260,6 @@
   <COMMENT></COMMENT>
 </MAP>
 </INVOKE>
-</SEQUENCE>
 </SEQUENCE>
 
 <INVOKE NAME="Utils" SERVICE="pub.utils:generateUUID">
