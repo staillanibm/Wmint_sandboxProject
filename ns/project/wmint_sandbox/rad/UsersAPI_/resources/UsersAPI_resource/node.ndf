@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">restResource</value>
+  <value name="node_subtype">unknown</value>
+  <value name="node_nsName">project.wmint_sandbox.rad.UsersAPI_.resources:UsersAPI_resource</value>
+  <value name="node_pkg">Wmint_sandboxProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">integration-admin</value>
+    <value name="modifiedBy">integration-admin</value>
+    <value name="createdDate">2026-12-17T16:33:09.950663768Z</value>
+    <value name="lastModifiedDate">2026-12-17T16:33:09.950663768Z</value>
+  </record>
+  <value name="is_public">false</value>
+  <record name="restResource" javaclass="com.wm.util.Values">
+    <value name="resourceName">UsersAPI_resource</value>
+    <value name="nsName">project.wmint_sandbox.rad.UsersAPI_.resources:UsersAPI_resource</value>
+    <array name="operations" type="record" depth="1">
+    </array>
+  </record>
+  <null name="originUri"/>
+  <value name="resourceName">UsersAPI_resource</value>
+  <Boolean name="modifiable">true</Boolean>
+  <null name="srcdoctypename"/>
+  <value name="assocdoctypename">project.wmint_sandbox.rad.UsersAPI_.resources.UsersAPI_resource_.docTypes:UsersAPI_resource</value>
+  <Boolean name="isjsonapi">false</Boolean>
+  <array name="attributes" type="record" depth="1">
+  </array>
+</Values>
