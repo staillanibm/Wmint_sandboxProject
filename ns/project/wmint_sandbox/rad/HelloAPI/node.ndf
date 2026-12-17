@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">restDescriptor</value>
+  <value name="node_subtype">restv2Descriptor</value>
+  <value name="node_nsName">project.wmint_sandbox.rad:HelloAPI</value>
+  <value name="node_pkg">Wmint_sandboxProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <record name="revisionData" javaclass="com.wm.util.Values">
+      <value name="createdBy">Integration Administrator</value>
+      <value name="createdByUserId">abc706d4afcc4149b1f3493c23debdee</value>
+      <number name="createdDate" type="Long">1797495837922</number>
+      <value name="lastModifiedBy">Integration Administrator</value>
+      <value name="lastModifiedByUserId">abc706d4afcc4149b1f3493c23debdee</value>
+      <number name="lastModifiedDate" type="Long">1797495837922</number>
+    </record>
+    <value name="createdBy">integration-admin</value>
+    <value name="createdDate">2026-12-17T08:23:57.898390397Z</value>
+    <value name="modifiedBy">integration-admin</value>
+    <value name="lastModifiedDate">2026-12-17T08:23:58.275909755Z</value>
+  </record>
+  <value name="is_public">true</value>
+  <null name="sourceUri"/>
+  <null name="swaggerUrl"/>
+  <Boolean name="modifiable">true</Boolean>
+  <record name="generalInfo" javaclass="com.wm.util.Values">
+    <value name="specVersion">2.0</value>
+    <value name="hostName">localhost:443</value>
+    <value name="basePath">/rad/project.wmint_sandbox.rad:HelloAPI</value>
+    <array name="schemes" type="value" depth="1">
+      <value>https</value>
+    </array>
+    <array name="consumes" type="value" depth="1">
+      <value>application/json</value>
+    </array>
+    <array name="produces" type="value" depth="1">
+      <value>application/json</value>
+    </array>
+  </record>
+  <record name="appInfo" javaclass="com.wm.util.Values">
+    <value name="appVersion">1.0</value>
+    <null name="title"/>
+    <null name="termsOfService"/>
+    <record name="contact" javaclass="com.wm.util.Values">
+      <null name="contactName"/>
+      <null name="contactUrl"/>
+      <null name="contactEmail"/>
+    </record>
+    <record name="license" javaclass="com.wm.util.Values">
+      <null name="licenseName"/>
+      <null name="licenseUrl"/>
+    </record>
+  </record>
+  <record name="restDefinitions" javaclass="com.wm.util.Values">
+  </record>
+  <record name="restResources" javaclass="com.wm.util.Values">
+  </record>
+  <Boolean name="matchRequestResponsePayloadWithRad">true</Boolean>
+  <null name="radSource"/>
+  <value name="radVersion">1.0</value>
+  <array name="generatedDoctypes" type="record" depth="1">
+  </array>
+  <array name="generatedServices" type="record" depth="1">
+  </array>
+  <array name="generatedRestResources" type="record" depth="1">
+  </array>
+  <Boolean name="addRootElementToResponse">true</Boolean>
+</Values>
