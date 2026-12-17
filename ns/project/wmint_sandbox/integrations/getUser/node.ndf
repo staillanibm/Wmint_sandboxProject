@@ -25,7 +25,7 @@
             <value name="field_usereditable">false</value>
           </record>
           <value name="is_public">false</value>
-          <value name="field_name">id</value>
+          <value name="field_name">userName</value>
           <value name="field_type">string</value>
           <value name="field_dim">0</value>
           <value name="nillable">true</value>
@@ -45,6 +45,25 @@
       <value name="form_qualified">false</value>
       <value name="is_global">false</value>
       <array name="rec_fields" type="record" depth="1">
+        <record javaclass="com.wm.util.Values">
+          <value name="node_type">field</value>
+          <value name="node_subtype">unknown</value>
+          <value name="node_comment"></value>
+          <record name="node_hints" javaclass="com.wm.util.Values">
+            <value name="field_largerEditor">false</value>
+            <value name="field_password">false</value>
+            <value name="field_usereditable">false</value>
+          </record>
+          <value name="is_public">false</value>
+          <value name="field_name">user</value>
+          <value name="field_type">recref</value>
+          <value name="field_dim">0</value>
+          <value name="nillable">true</value>
+          <value name="form_qualified">false</value>
+          <value name="is_global">false</value>
+          <value name="modifiable">true</value>
+          <value name="rec_ref">project.wmint_sandbox.documenttypes:User</value>
+        </record>
       </array>
       <value name="modifiable">true</value>
     </record>
@@ -62,9 +81,8 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">integration-admin</value>
-    <value name="createdDate">2026-12-17T16:16:22.290624279Z</value>
-    <value name="lastModifiedDate">2026-12-17T16:16:22.290624279Z</value>
+    <value name="lastModifiedBy">integration-admin</value>
+    <value name="lastModifiedDate">2026-12-17T16:24:13.120259854Z</value>
     <value name="displayName">getUser</value>
     <value name="description"></value>
     <array name="appList" type="record" depth="1">
@@ -78,7 +96,7 @@
         <value name="name">Database</value>
         <value name="itemType">APPS</value>
         <record name="operation" javaclass="com.wm.util.Values">
-          <value name="operationName">selectuserById</value>
+          <value name="operationName">getUserByUserName</value>
           <value name="isCustom">true</value>
           <value name="operationType">actions</value>
           <value name="connectionType">sagcloud</value>
@@ -131,6 +149,7 @@
         <Boolean name="xmlMapsetSupported">true</Boolean>
         <null name="mapSet"/>
         <null name="outputMapSet"/>
+        <value name="nodePathForDebug">0</value>
       </record>
     </record>
     <value name="modifiedBy">integration-admin</value>
