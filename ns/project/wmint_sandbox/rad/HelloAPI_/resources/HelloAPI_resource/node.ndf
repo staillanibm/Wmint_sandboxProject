@@ -9,7 +9,7 @@
     <value name="createdBy">integration-admin</value>
     <value name="modifiedBy">integration-admin</value>
     <value name="createdDate">2026-12-17T08:23:57.797240467Z</value>
-    <value name="lastModifiedDate">2026-12-17T08:24:15.915304596Z</value>
+    <value name="lastModifiedDate">2026-12-17T08:24:27.087540276Z</value>
   </record>
   <value name="is_public">false</value>
   <record name="restResource" javaclass="com.wm.util.Values">
