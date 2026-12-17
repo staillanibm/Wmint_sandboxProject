@@ -115,7 +115,7 @@
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
     <value name="lastModifiedBy">integration-admin</value>
-    <value name="lastModifiedDate">2026-12-17T17:38:23.854715027Z</value>
+    <value name="lastModifiedDate">2026-12-17T17:38:38.988368410Z</value>
     <value name="displayName">messageTrigger_target</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">

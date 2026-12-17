@@ -9,7 +9,7 @@
     <value name="createdBy">integration-admin</value>
     <value name="createdDate">2026-12-17T17:20:22.985981253Z</value>
     <value name="modifiedBy">integration-admin</value>
-    <value name="lastModifiedDate">2026-12-17T17:36:04.362495165Z</value>
+    <value name="lastModifiedDate">2026-12-17T17:38:38.983004628Z</value>
   </record>
   <value name="is_public">false</value>
   <value name="trigger_type">streaming-trigger</value>
