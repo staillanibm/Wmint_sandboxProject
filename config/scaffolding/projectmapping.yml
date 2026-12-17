@@ -1,7 +1,7 @@
 version: "1.0"
 projectName: Wmint_sandboxProject
 runtimes:
-- runtimeAlias: Cloud Designtime
+- runtimeAlias: wmintruntime
   assets:
   - name: sttdemo
     type: clientapplication
