@@ -24,6 +24,10 @@ services:
   packages:
   - name: WmPublic
     version: 12.1.0.0.1351
+- serviceName: pub.json:documentToJSON
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1351
 - serviceName: project.wmint_sandbox.integrations:sayHello
   packages:
   - name: Wmint_sandboxProject
