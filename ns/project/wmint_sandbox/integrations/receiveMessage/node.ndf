@@ -82,7 +82,7 @@
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
     <value name="lastModifiedBy">integration-admin</value>
-    <value name="lastModifiedDate">2026-12-17T17:12:03.074777745Z</value>
+    <value name="lastModifiedDate">2026-12-17T17:16:22.289260699Z</value>
     <value name="displayName">receiveMessage</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">
@@ -125,6 +125,10 @@
         <null name="outputMapSet"/>
         <Boolean name="serviceReferenceResolved">true</Boolean>
         <value name="nodePathForDebug">0.0</value>
+      </record>
+      <record name="/0/1" javaclass="com.wm.util.Values">
+        <value name="name">EXIT</value>
+        <value name="itemType">CONTROLS</value>
       </record>
       <record name="/1" javaclass="com.wm.util.Values">
         <null name="name"/>
