@@ -5,6 +5,12 @@
   <value name="node_subtype">unknown</value>
   <value name="node_nsName">project.wmint_sandbox.eventtriggers:messageTrigger</value>
   <value name="node_pkg">Wmint_sandboxProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">integration-admin</value>
+    <value name="createdDate">2026-12-17T17:20:22.985981253Z</value>
+    <value name="modifiedBy">integration-admin</value>
+    <value name="lastModifiedDate">2026-12-17T17:21:04.897226168Z</value>
+  </record>
   <value name="is_public">false</value>
   <value name="trigger_type">streaming-trigger</value>
   <record name="trigger" javaclass="com.wm.util.Values">
@@ -31,12 +37,18 @@
     <value name="pollingInterval">5</value>
     <value name="pollingIntervalUnit">SECONDS</value>
     <number name="pollingRequestSize" type="Integer">100</number>
-    <null name="aliasName"/>
+    <value name="aliasName">Wmint_sandboxProject_project.wmint_sandbox.streaming.connections:EmbeddedMessaging</value>
     <Boolean name="enabled">false</Boolean>
     <value name="transientFailureAction">NONE</value>
     <value name="failureAction">NONE</value>
     <null name="resourceMonitorSvc"/>
     <array name="source" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="label">messageTrigger</value>
+        <value name="referenceId">project.wmint_sandbox.streaming.connections.eventsource:MessageSpec</value>
+        <null name="destinationName"/>
+        <null name="destinationType"/>
+      </record>
     </array>
     <record name="window" javaclass="com.wm.util.Values">
       <value name="type">SINGLE_EVENT</value>
@@ -44,13 +56,13 @@
       </record>
     </record>
     <array name="process" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="processId">messageTrigger</value>
+        <array name="intermediate" type="record" depth="1">
+        </array>
+        <array name="terminal" type="record" depth="1">
+        </array>
+      </record>
     </array>
-  </record>
-  <value name="LOCK_REQUIRED">true</value>
-  <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">integration-admin</value>
-    <value name="modifiedBy">integration-admin</value>
-    <value name="createdDate">2026-12-17T17:20:22.985981253Z</value>
-    <value name="lastModifiedDate">2026-12-17T17:20:22.985981253Z</value>
   </record>
 </Values>
