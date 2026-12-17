@@ -7,3 +7,12 @@ packages:
   gitUrl: https://github.com/staillanibm
   gitUsername: staillanibm
   gitBranch: main
+services:
+- serviceName: project.wmint_sandbox.integrations:sayHello
+  packages:
+  - name: Wmint_sandboxProject
+    version: "1.0"
+- serviceName: project.wmint_sandbox.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: Wmint_sandboxProject
+    version: "1.0"
