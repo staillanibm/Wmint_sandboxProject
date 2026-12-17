@@ -10,7 +10,7 @@
       <value name="createdBy">integration-admin</value>
       <value name="modifiedBy">integration-admin</value>
       <value name="createdDate">2026-12-17T08:23:57.823852756Z</value>
-      <value name="lastModifiedDate">2026-12-17T08:24:27.093449883Z</value>
+      <value name="lastModifiedDate">2026-12-17T08:24:34.405848305Z</value>
     </record>
     <value name="is_public">false</value>
     <value name="field_name">HelloAPI_resource</value>
