@@ -21,6 +21,14 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+- serviceName: project.wmint_sandbox.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:getUserByUserName
+  packages:
+  - name: Wmint_sandboxProject
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: project.wmint_sandbox.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:selectuserById
   packages:
   - name: Wmint_sandboxProject
