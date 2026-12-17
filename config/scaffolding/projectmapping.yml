@@ -5,3 +5,5 @@ runtimes:
   assets:
   - name: sttdemo
     type: clientapplication
+  - name: Wmint_sandboxProject.project.wmint_sandbox.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections.PostgresOCP
+    type: connection
