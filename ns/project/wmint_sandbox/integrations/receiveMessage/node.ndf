@@ -82,7 +82,7 @@
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
     <value name="lastModifiedBy">integration-admin</value>
-    <value name="lastModifiedDate">2026-12-17T14:25:40.870671559Z</value>
+    <value name="lastModifiedDate">2026-12-17T14:30:37.256885346Z</value>
     <value name="displayName">receiveMessage</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">
@@ -198,6 +198,26 @@
         <null name="name"/>
         <value name="itemType">SERVICES</value>
         <record name="serviceInfo" javaclass="com.wm.util.Values">
+          <value name="groupDisplayName">JSON</value>
+          <value name="groupName">json</value>
+          <null name="services"/>
+        </record>
+        <record name="serviceName" javaclass="com.wm.util.Values">
+          <value name="displayName">documentToJSON</value>
+          <value name="serviceName">pub.json:documentToJSON</value>
+          <value name="transformerSupport">true</value>
+        </record>
+        <number name="ui_step_index" type="Long">7</number>
+        <value name="nodePathNew">4</value>
+        <number name="nodeIndex" type="Long">4</number>
+        <number name="lineNumberForDebug" type="Long">7</number>
+        <null name="mapSet"/>
+        <null name="outputMapSet"/>
+      </record>
+      <record name="/5" javaclass="com.wm.util.Values">
+        <null name="name"/>
+        <value name="itemType">SERVICES</value>
+        <record name="serviceInfo" javaclass="com.wm.util.Values">
           <value name="groupDisplayName">Flow</value>
           <value name="groupName">flow</value>
           <null name="services"/>
@@ -207,12 +227,13 @@
           <value name="serviceName">pub.flow:setHTTPResponse</value>
           <value name="transformerSupport">true</value>
         </record>
-        <number name="ui_step_index" type="Long">7</number>
-        <value name="nodePathNew">4</value>
-        <number name="nodeIndex" type="Long">4</number>
-        <number name="lineNumberForDebug" type="Long">7</number>
+        <number name="ui_step_index" type="Long">8</number>
+        <value name="nodePathNew">5</value>
+        <number name="nodeIndex" type="Long">5</number>
+        <number name="lineNumberForDebug" type="Long">8</number>
         <null name="mapSet"/>
         <null name="outputMapSet"/>
+        <Boolean name="xmlMapsetSupported">true</Boolean>
       </record>
     </record>
     <value name="modifiedBy">integration-admin</value>
