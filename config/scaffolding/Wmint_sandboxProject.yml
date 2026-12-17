@@ -37,6 +37,22 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+- serviceName: project.wmint_sandbox.eventtriggers.messageTrigger_:messageTrigger_target
+  packages:
+  - name: Wmint_sandboxProject
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+- serviceName: pub.json:documentToJSON
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1351
+- serviceName: pub.flow:debugLog
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1351
 - serviceName: project.wmint_sandbox.integrations:getUser
   packages:
   - name: Wmint_sandboxProject
@@ -70,10 +86,6 @@ services:
   - name: WmPublic
     version: 12.1.0.0.1351
 - serviceName: pub.date:getCurrentDateString
-  packages:
-  - name: WmPublic
-    version: 12.1.0.0.1351
-- serviceName: pub.json:documentToJSON
   packages:
   - name: WmPublic
     version: 12.1.0.0.1351
