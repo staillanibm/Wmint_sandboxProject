@@ -82,7 +82,7 @@
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
     <value name="lastModifiedBy">integration-admin</value>
-    <value name="lastModifiedDate">2026-12-17T16:24:13.120259854Z</value>
+    <value name="lastModifiedDate">2026-12-17T16:25:37.743435423Z</value>
     <value name="displayName">getUser</value>
     <value name="description"></value>
     <array name="appList" type="record" depth="1">
@@ -150,6 +150,14 @@
         <null name="mapSet"/>
         <null name="outputMapSet"/>
         <value name="nodePathForDebug">0</value>
+      </record>
+      <record name="/1" javaclass="com.wm.util.Values">
+        <value name="itemType">CONTROLS</value>
+        <value name="name">TRANSFORM</value>
+        <number name="ui_step_index" type="Long">2</number>
+        <value name="nodePathNew">1</value>
+        <number name="nodeIndex" type="Long">1</number>
+        <number name="lineNumberForDebug" type="Long">2</number>
       </record>
     </record>
     <value name="modifiedBy">integration-admin</value>
