@@ -13,13 +13,13 @@
         <number name="createdDate" type="Long">1797524386809</number>
         <value name="lastModifiedBy">integration-admin</value>
         <value name="lastModifiedByUserId">abc706d4afcc4149b1f3493c23debdee</value>
-        <number name="lastModifiedDate" type="Long">1797524757201</number>
+        <number name="lastModifiedDate" type="Long">1797524759358</number>
       </record>
       <Boolean name="wMIODocTypeReplica">true</Boolean>
       <value name="createdBy">integration-admin</value>
       <value name="modifiedBy">integration-admin</value>
       <value name="createdDate">2026-12-17T16:19:46.810744203Z</value>
-      <value name="lastModifiedDate">2026-12-17T16:25:57.206377737Z</value>
+      <value name="lastModifiedDate">2026-12-17T16:25:59.363226552Z</value>
     </record>
     <value name="is_public">false</value>
     <value name="field_type">record</value>
